@@ -12,7 +12,7 @@ public class Main {   public static void main(String[] args) {
         // OBJECT CONSTRUCTOR 1
         Mahasiswa mhs1 = new Mahasiswa();
 
-        System.out.println("================");
+        System.out.println("================"); //update dikit
 
         // OBJECT CONSTRUCTOR 2
         Mahasiswa mhs2 = new Mahasiswa("22001");
